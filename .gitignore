@@ -1,0 +1,18 @@
+# Python environment: recreate with
+#   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/
+__pycache__/
+*.pyc
+
+# Lambda zip files, if you build one by hand
+*.zip
+
+# macOS
+.DS_Store
+
+# Emulator per-run files (keys and certificate change every start). They normally live in
+# ~/.aws/emulator/, outside this folder; this keeps an accidental copy out of the repo.
+config
+emulator_credentials
+ca.pem
+*.env

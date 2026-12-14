@@ -1,0 +1,3 @@
+# For running the step 3 and 4 scripts on your Mac.
+# Lambda functions on real AWS already include boto3, so the Lambda code doesn't ship it.
+boto3
