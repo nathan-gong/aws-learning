@@ -19,6 +19,7 @@ The person using this repo is new to AWS. When helping:
 | `04-secrets/` | Fake secret `learning/dev/partner-api`, created and read |
 | `05-hello-lambda/` | Minimal handler: event, context, logging, env vars |
 | `06-user-profile-lambda/` | One Lambda combining Secrets Manager (cached), DynamoDB and JSON logs; returns API Gateway-style `{statusCode, body}` |
+| `07-mobile-backend/` | REST API Lambda (register, login, account) for the iOS coding exercise in `../mobile-live-coding-exercise-swift`, matching its `mock-server/server.py` responses. `bridge.py` stands in for API Gateway on `127.0.0.1:8080` (the app's `baseURL`); `smoke-test.sh` checks every route |
 | `emulator/Dockerfile` | Builds the emulator image from the latest Linux package |
 | `lambda-trust-policy.json`, `*/policy.json` | IAM trust policy and least-privilege permissions per function |
 

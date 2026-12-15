@@ -1,0 +1,10 @@
+{
+  "version": "2.0",
+  "routeKey": "$default",
+  "rawPath": "/health",
+  "rawQueryString": "",
+  "headers": {},
+  "requestContext": { "requestId": "test-health", "http": { "method": "GET", "path": "/health" } },
+  "body": null,
+  "isBase64Encoded": false
+}

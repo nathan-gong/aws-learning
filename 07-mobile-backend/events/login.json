@@ -1,0 +1,10 @@
+{
+  "version": "2.0",
+  "routeKey": "$default",
+  "rawPath": "/login",
+  "rawQueryString": "",
+  "headers": { "content-type": "application/json" },
+  "requestContext": { "requestId": "test-login", "http": { "method": "POST", "path": "/login" } },
+  "body": "{\"username\": \"janedoe\", \"password\": \"securepassword\"}",
+  "isBase64Encoded": false
+}

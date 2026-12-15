@@ -24,6 +24,7 @@ Every script checks that it's talking to the emulator (account `000000000000`) b
 | 4 | `04-secrets` | Storing and reading a secret | `./04-secrets/setup.sh`, then `.venv/bin/python 04-secrets/read_secret.py` |
 | 5 | `05-hello-lambda` | Handler, event, context, logging, env vars | `./05-hello-lambda/deploy.sh` |
 | 6 | `06-user-profile-lambda` | One Lambda using Secrets Manager + DynamoDB + structured logs | `./06-user-profile-lambda/deploy.sh` |
+| 7 | `07-mobile-backend` | A REST API backend for an iOS app: accounts, password hashing, signed tokens | See `07-mobile-backend/README.md` |
 
 Read each file before running it; the comments explain the why.
 

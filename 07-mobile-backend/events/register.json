@@ -1,0 +1,10 @@
+{
+  "version": "2.0",
+  "routeKey": "$default",
+  "rawPath": "/accounts",
+  "rawQueryString": "",
+  "headers": { "content-type": "application/json" },
+  "requestContext": { "requestId": "test-register", "http": { "method": "POST", "path": "/accounts" } },
+  "body": "{\"username\": \"janedoe\", \"password\": \"securepassword\"}",
+  "isBase64Encoded": false
+}
